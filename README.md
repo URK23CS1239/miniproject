@@ -1,3 +1,45 @@
+# Solar Flare Dashboard
+
+A small dashboard showing solar flare events with interactive charts, a map, and playback features.
+
+Features
+- View and filter flares by date range
+- KPI cards with trend indicators
+- Live alerts banner
+- Impact simulation overlay and fullscreen map
+- Timeline playback and region search
+- Backend API (Express + Mongoose)
+
+Screenshots
+Place screenshots in `client/screenshots/` and reference them here, for example:
+
+![Dashboard](client/screenshots/dashboard-1.png)
+
+Local setup (Windows)
+
+Prerequisites:
+- Node.js 16+ and npm
+- MongoDB running locally or provide `MONGO_URI`
+
+Install & run:
+```powershell
+cd "C:\Users\joyvi\OneDrive\Desktop\PROJECTS\SolarFlareApp"
+npm install
+# start backend
+npm run server
+# open in browser (backend serves client):
+# http://localhost:5000
+```
+
+API Endpoints
+- `GET /api/flares` — list flares
+- `GET /api/flares/chart` — aggregated counts for charts
+
+Contributing
+- Fork, create a branch, add changes, open a PR.
+
+License
+Specify a license if desired.
 # ☀️ Solar Flare Dashboard
 
 A comprehensive real-time solar flare monitoring system with data sourced from NASA's DONKI API and a local MongoDB database. Features an interactive dashboard with filtering, pagination, data visualization, and CSV export capabilities.

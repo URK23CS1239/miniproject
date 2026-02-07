@@ -1,4 +1,30 @@
 node_modules/
+npm-debug.log*
+yarn.lock
+package-lock.json
+
+# Build
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.sublime-workspace
+
+# OneDrive / Windows temp
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+node_modules/
 server/node_modules/
 client/node_modules/
 .env
